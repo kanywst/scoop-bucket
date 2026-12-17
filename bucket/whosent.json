@@ -1,16 +1,16 @@
 {
-    "version": "0.6.1",
+    "version": "0.6.2",
     "description": "TUI for delegation chains (JWT token exchange, Biscuit, UCAN, macaroons): who sent this agent, how authority narrows hop by hop, and where trust breaks",
     "homepage": "https://github.com/dyokto/whosent",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dyokto/whosent/releases/download/v0.6.1/whosent-0.6.1-windows-amd64.zip",
-            "hash": "cfcfcecec88f591eae99eb304650447faa8eb721833b653cc8b8d535739b0192"
+            "url": "https://github.com/dyokto/whosent/releases/download/v0.6.2/whosent-0.6.2-windows-amd64.zip",
+            "hash": "d9fe41ca23c9137a05223d8ca771f26472f1ba59a199600893b88d1867f18f2f"
         },
         "arm64": {
-            "url": "https://github.com/dyokto/whosent/releases/download/v0.6.1/whosent-0.6.1-windows-arm64.zip",
-            "hash": "19e65640b18c18436c957ce00554451727390e5e25f823abc70fd889704bfe44"
+            "url": "https://github.com/dyokto/whosent/releases/download/v0.6.2/whosent-0.6.2-windows-arm64.zip",
+            "hash": "c1b3ea4e7876f274f512dda2a65897f4d117830079f164d7df9f3ec05428d7e0"
         }
     },
     "bin": "whosent.exe",
