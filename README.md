@@ -1,4 +1,4 @@
-<img src="assets/logo.png" alt="A pelican with a red bucket in its bill" width="150" align="right">
+<img src="assets/logo.svg" alt="A pelican with a red bucket in its bill" width="150" align="right">
 
 # scoop-bucket
 
