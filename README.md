@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="A pelican with a red bucket in its bill" width="150" align="right">
+
 # scoop-bucket
 
 A [Scoop](https://scoop.sh) bucket for kanywst's tools.
